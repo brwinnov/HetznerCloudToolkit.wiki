@@ -9,7 +9,6 @@ Welcome to the **Hetzner Cloud Toolkit** wiki! This extension brings Hetzner Clo
 - **[Server Management](Server-Management)** — Create, configure, and manage servers
 - **[Network Management](Network-Management)** — Create and manage private networks
 - **[SSH Keys & Authentication](SSH-Keys-Authentication)** — SSH key generation and management
-- **[Tailscale Integration](Tailscale-Integration)** — Auto-install Tailscale on servers
 - **[API & Development](API-Development)** — Architecture, development guide, extending the extension
 - **[Troubleshooting](Troubleshooting)** — Common issues and solutions
 - **[Contributing](Contributing)** — How to contribute to the project
@@ -20,7 +19,6 @@ The **Hetzner Cloud Toolkit** is an unofficial, community-maintained VS Code ext
 
 - ✅ Create and manage servers without leaving your editor
 - ✅ Manage networks, SSH keys, and Infrastructure as Code
-- ✅ Auto-inject Tailscale for secure VPN access
 - ✅ Support multiple Hetzner Cloud projects
 - ✅ All credentials stored securely in VS Code's SecretStorage
 
@@ -32,7 +30,6 @@ The **Hetzner Cloud Toolkit** is an unofficial, community-maintained VS Code ext
 | **Multi-Project Support** | Manage multiple Hetzner Cloud projects from one extension |
 | **Network Management** | Create and manage private networks with subnets |
 | **SSH Key Management** | Manage SSH keys with built-in key generation guide |
-| **Tailscale Auto-Inject** | Automatically add Tailscale to cloud-init on server creation |
 | **Secure Token Storage** | All API tokens encrypted in VS Code's SecretStorage |
 | **Real-Time Status** | Live server status indicators (running, off, initializing) |
 

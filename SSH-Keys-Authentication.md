@@ -477,4 +477,4 @@ echo "Deployment complete"
 
 ---
 
-**Next:** Set up [Tailscale Integration](Tailscale-Integration) 👉
+**Next:** Explore the [Features Guide](Features-Guide) 👉

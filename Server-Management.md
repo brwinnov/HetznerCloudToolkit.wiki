@@ -180,10 +180,8 @@ Custom startup script (optional).
   - Setting environment variables
   - Creating users
   - Starting services
-  - Injecting Tailscale (extension does this)
 
 **Pre-filled Content:**
-- Extension auto-adds Tailscale block (if enabled)
 - You can edit before confirming creation
 
 **Common Commands:**
@@ -203,15 +201,6 @@ runcmd:
 - `#cloud-config` — Format indicator (must be first)
 - `packages` — List of packages to install
 - `runcmd` — Shell commands to run
-
-**Tailscale Injection:**
-- If enabled in settings, extension adds:
-  ```yaml
-  runcmd:
-    - curl -fsSL https://tailscale.com/install.sh | sh
-    - tailscale up --authkey=ts_... --accept-routes --ssh
-  ```
-- Your custom commands appear after this
 
 **Tips:**
 - Start simple; test on small server first

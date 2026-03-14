@@ -26,9 +26,6 @@ HetznerCloudToolkit/
 │   │   ├── sshKeysProvider.ts      # SSH KEYS tree
 │   │   ├── firewallsProvider.ts    # FIREWALLS tree
 │   │   └── volumesProvider.ts      # VOLUMES tree
-│   ├── tailscale/
-│   │   ├── authKeyManager.ts       # Secure Tailscale key storage
-│   │   └── cloudInitInjector.ts    # Cloud-init Tailscale block
 │   ├── utils/
 │   │   └── secretStorage.ts        # TokenManager, CloudInitLibrary
 │   └── webviews/

@@ -59,19 +59,7 @@ For password-less server access, set up SSH keys:
 
 **Note**: You only need to do this once per project.
 
-## 5️⃣ (Optional) Configure Tailscale
-
-To auto-install Tailscale on your servers:
-
-1. Create a Tailscale account at [tailscale.com](https://tailscale.com)
-2. In the **SETUP** panel, click **Set Tailscale Auth Key**
-3. Log in to [Tailscale Admin Console](https://login.tailscale.com/admin) and generate an **Auth Key** (one-time, pre-approved)
-4. Paste it into the extension
-5. The extension will now auto-inject Tailscale into your server's cloud-init
-
-**Note**: Authentication keys are stored securely in VS Code's SecretStorage.
-
-## 6️⃣ Create Your First Server
+## 5️⃣ Create Your First Server
 
 1. Open the **SERVERS** panel in the sidebar
 2. Click the **＋** button, or run `Hetzner Cloud Toolkit: Create Server` from the Command Palette
@@ -81,16 +69,15 @@ To auto-install Tailscale on your servers:
    - **Step 3: OS Image** — Pick your OS (Ubuntu, Debian, CentOS, etc.)
    - **Step 4: SSH Keys** — Select keys for root access
    - **Step 5: Network** — Optionally add to a private network
-   - **Step 6: Cloud-Init** — Add custom scripts (Tailscale auto-injects here)
+   - **Step 6: Cloud-Init** — Add custom startup scripts
    - **Step 7: Review** — Confirm all settings and create
 
 4. Your new server will appear in the **SERVERS** panel within seconds
 5. Right-click to **Power On**, **Power Off**, **Reboot**, or **Delete**
 
-## 7️⃣ Next Steps
+## 6️⃣ Next Steps
 
 - **[Manage Networks](Network-Management)** — Create private networks for your servers
-- **[Learn about Tailscale Integration](Tailscale-Integration)** — Auto-install VPN on servers
 - **[Explore the Full Feature Guide](Features-Guide)** — Discover all capabilities
 
 ## ❓ Troubleshooting Initial Setup

@@ -74,7 +74,6 @@ Work with multiple Hetzner Cloud projects (accounts) from a single extension ins
 
 #### Step 6: Cloud-Init
 - View and edit cloud-init script
-- Tailscale is auto-injected here (if enabled)
 - Add custom commands for automated setup
 
 #### Step 7: Review
@@ -172,43 +171,6 @@ Securely manage SSH keys for authentication.
 
 ---
 
-## 🐟 Tailscale Integration
-
-Auto-install Tailscale VPN on servers during creation.
-
-### Set Up Tailscale Auth Key
-
-1. Create a free account at [tailscale.com](https://tailscale.com)
-2. Go to [Admin Console](https://login.tailscale.com/admin)
-3. Sidebar → **Settings** → **Keys and OAuth** → **Auth keys**
-4. Click **Generate auth key**
-   - Enable **Reusable** (optional)
-   - Enable **Pre-approved** (recommended)
-5. Copy the key
-6. In extension's **SETUP** panel, click **Set Tailscale Auth Key**
-7. Paste the key
-8. Stored securely in VS Code's SecretStorage
-
-### Auto-Inject Tailscale
-
-During **server creation** (Step 6: Cloud-Init):
-- Toggle **Inject Tailscale** on/off
-- If enabled, Hetzner Cloud Toolkit adds cloud-init commands:
-  ```bash
-  runcmd:
-    - curl -fsSL https://tailscale.com/install.sh | sh
-    - tailscale up --authkey=ts_[...] --accept-routes --ssh
-  ```
-- Server joins your Tailscale network automatically
-
-### Tailscale Configuration
-
-Via extension settings, customize Tailscale injection:
-- `Hetzner Cloud Toolkit.tailscale.enableByDefault` — Pre-check Tailscale toggle
-- `Hetzner Cloud Toolkit.tailscale.extraArgs` — Extra flags (default: `--accept-routes --ssh`)
-
----
-
 ## 🖼️ Additional Resource Panels
 
 The sidebar includes read-only views of other Hetzner resources:
@@ -229,20 +191,6 @@ The sidebar includes read-only views of other Hetzner resources:
 - Attach to servers
 
 ---
-
-## 🎛️ Extension Settings
-
-Customize behavior via VS Code settings:
-
-| Setting | Default | Purpose |
-|---------|---------|---------|
-| `Hetzner Cloud Toolkit.tailscale.enableByDefault` | `true` | Pre-check Tailscale in server wizard |
-| `Hetzner Cloud Toolkit.tailscale.extraArgs` | `--accept-routes --ssh` | Extra CLI args for `tailscale up` |
-
-Edit settings:
-1. Open **VS Code Settings** (Ctrl+,)
-2. Search for `Hetzner Cloud Toolkit`
-3. Modify as needed
 
 ---
 
