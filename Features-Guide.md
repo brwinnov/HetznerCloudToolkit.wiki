@@ -228,16 +228,6 @@ The sidebar includes read-only views of other Hetzner resources:
 - Resize and manage
 - Attach to servers
 
-### Load Balancers
-- Create and manage load balancers
-- Add server targets
-- Configure algorithms
-
-### Storage Boxes
-- View Hetzner Robot storage boxes
-- Mount via cloud-init
-- Backup and archival storage
-
 ---
 
 ## 🎛️ Extension Settings

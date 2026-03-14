@@ -9,17 +9,14 @@ HetznerCloudToolkit/
 ├── src/
 │   ├── extension.ts                 # Entry point - activate/deactivate
 │   ├── api/
-│   │   ├── hetzner.ts              # Hetzner Cloud REST API client
-│   │   └── robot.ts                # Hetzner Robot API client
+│   │   └── hetzner.ts              # Hetzner Cloud REST API client
 │   ├── commands/
 │   │   ├── manageTokens.ts         # Token CRUD operations
 │   │   ├── serverCommands.ts       # Server create/power/delete
 │   │   ├── networkCommands.ts      # Network CRUD
 │   │   ├── sshKeyCommands.ts       # SSH key CRUD
 │   │   ├── firewallCommands.ts     # Firewall & rules CRUD
-│   │   ├── volumeCommands.ts       # Volume operations
-│   │   ├── storageBoxCommands.ts   # Robot storage boxes
-│   │   └── loadBalancerCommands.ts # Load balancer CRUD
+│   │   └── volumeCommands.ts       # Volume operations
 │   ├── providers/
 │   │   ├── setupProvider.ts        # SETUP tree view (onboarding)
 │   │   ├── projectsProvider.ts     # PROJECTS selector
@@ -28,15 +25,12 @@ HetznerCloudToolkit/
 │   │   ├── imagesProvider.ts       # IMAGES tree
 │   │   ├── sshKeysProvider.ts      # SSH KEYS tree
 │   │   ├── firewallsProvider.ts    # FIREWALLS tree
-│   │   ├── volumesProvider.ts      # VOLUMES tree
-│   │   ├── storageBoxProvider.ts   # STORAGE BOXES tree
-│   │   └── loadBalancersProvider.ts # LOAD BALANCERS tree
+│   │   └── volumesProvider.ts      # VOLUMES tree
 │   ├── tailscale/
 │   │   ├── authKeyManager.ts       # Secure Tailscale key storage
 │   │   └── cloudInitInjector.ts    # Cloud-init Tailscale block
 │   ├── utils/
-│   │   ├── secretStorage.ts        # TokenManager, credential managers
-│   │   └── storageBoxInjector.ts   # CIFS mount cloud-init
+│   │   └── secretStorage.ts        # TokenManager, CloudInitLibrary
 │   └── webviews/
 │       ├── serverWizard.ts         # 7-step server creation WebView
 │       ├── serverDetail.ts         # Server detail panel
@@ -114,19 +108,6 @@ class HetznerClient {
 - Automatic error handling
 - Pagination support
 
-#### `api/robot.ts`
-Hetzner Robot API client (HTTP Basic Auth)
-
-```typescript
-class RobotClient {
-  constructor(username: string, password: string) {};
-  
-  // Storage boxes
-  async listStorageBoxes(): Promise<StorageBox[]>
-  async getStorageBox(id: number): Promise<StorageBox>
-}
-```
-
 ---
 
 ### 3. TokenManager (Secure Storage)
@@ -189,7 +170,6 @@ class ServersProvider implements vscode.TreeDataProvider<ServerItem> {
 - `sshKeysProvider.ts` — SSH KEYS tree
 - `firewallsProvider.ts` — FIREWALLS tree (rules as children)
 - `volumesProvider.ts` — VOLUMES tree
-- `loadBalancersProvider.ts` — LOAD BALANCERS tree
 
 ---
 

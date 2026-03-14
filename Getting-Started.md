@@ -34,7 +34,6 @@ The extension requires **Read & Write** access to:
 - SSH Keys
 - Firewalls
 - Volumes
-- Load Balancers
 
 ## 3️⃣ Add Your Token to the Extension
 

@@ -38,7 +38,7 @@ The **Hetzner Cloud Toolkit** is an unofficial, community-maintained VS Code ext
 
 ## 📦 Installation
 
-Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=brwinnov.vscode-hetzner-cloud):
+Install from the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=brwinnovvsce.vscode-hetzner-cloud):
 
 ```bash
 # Direct VSIX download
@@ -48,7 +48,7 @@ https://github.com/brwinnov/vscode-hetzner-cloud/releases/latest/download/vscode
 ## 🔗 Links
 
 - **GitHub Repository**: https://github.com/brwinnov/vscode-hetzner-cloud
-- **VS Code Marketplace**: https://marketplace.visualstudio.com/items?itemName=brwinnov.vscode-hetzner-cloud
+- **VS Code Marketplace**: https://marketplace.visualstudio.com/items?itemName=brwinnovvsce.vscode-hetzner-cloud
 - **Hetzner Cloud Console**: https://console.hetzner.cloud
 - **Hetzner Cloud API Docs**: https://docs.hetzner.cloud/
 
